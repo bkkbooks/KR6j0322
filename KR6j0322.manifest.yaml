@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6j0322/v1
+canonical_location: https://kanripo.org/bkk/KR6j0322/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛頂瑜伽青頸大悲王觀自在念誦儀軌
+  identifiers:
+    alt_id:
+    - T20n1112
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1112.xml
+    old_id: T20n1112
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0322_000.yaml, hash: 'sha256:33933926e81d92b9603ff9d9e05ae0b63fc602dddfda95fb924bdff8f6ea1f6e'}
+  - {seq: 1, filename: KR6j0322_001.yaml, hash: 'sha256:8e75522ddd3a4ed87b0d26ee655ae9a8a079972fa0c27a18b7fe723f78881de8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0322_001.markers.yaml, hash: 'sha256:6af05c782ca2f974b71895ca36997b0d0b375e5227436b9965e392f4cc590bf2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0322_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9020
+  label: '金剛頂瑜伽青頸大悲王觀自在
+
+    念誦儀軌'
+  type: juan
+  level: 1
+hash: sha256:67fa7d8b3f24c6cc0ce7e4c4e3ed942ea26f8a6d41b5264bcae72789c4d24387
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
