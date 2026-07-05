@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0322_000.yaml, hash: 'sha256:33933926e81d92b9603ff9d9e05ae0b63fc602dddfda95fb924bdff8f6ea1f6e'}
-  - {seq: 1, filename: KR6j0322_001.yaml, hash: 'sha256:8e75522ddd3a4ed87b0d26ee655ae9a8a079972fa0c27a18b7fe723f78881de8'}
+  - {seq: 1, filename: KR6j0322_001.yaml, hash: 'sha256:7015ea7e69419ff372bbd2d6d694ed973e80d7930fc93a5af6e5e79f2a02c770'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0322_001.markers.yaml, hash: 'sha256:6af05c782ca2f974b71895ca36997b0d0b375e5227436b9965e392f4cc590bf2'}
+  - {seq: 0, role: markers, filename: assets/KR6j0322_000.markers.yaml, hash: 'sha256:5d809abd6967e77d83d5d367cb9f4c2ebb19961e5905de6c057aac3ebf7e3ef3'}
+  - {seq: 1, role: markers, filename: assets/KR6j0322_001.markers.yaml, hash: 'sha256:c5192da835a2f5f1548975dd8967b24ab6decf0e90ecfb857ee5f70da05b3069'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     念誦儀軌'
   type: juan
   level: 1
-hash: sha256:67fa7d8b3f24c6cc0ce7e4c4e3ed942ea26f8a6d41b5264bcae72789c4d24387
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:529c90bb2e9a6306ff6aa79f21a985ffa6c8d89e44b77778303bbb2e90401a88
